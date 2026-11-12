@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "0.2.1",
-  "url": "https://github.com/ziksanchez/NaviaXP-Updates/releases/download/0.2.1/NaviaXP-0.2.1-release.apk",
-  "notas": "- Se corrige que los juegos que usaban Ruby 1.8 se cerraran después de jugar un rato.\n- Se corrigen ciertos bugs que ocurrían con el teclado virtual a la hora de ingresar texto.\n- Se corrigen bugs y se mejora la compatibilidad en varios juegos.",
-  "notes": "- Fixes games that use Ruby 1.8 closing after playing for a while.\n- Fixes some bugs with the virtual keyboard when entering text.\n- Fixes bugs and improves compatibility with several games.",
-  "notes_fr": "- Corrige la fermeture des jeux utilisant Ruby 1.8 après un moment de jeu.\n- Corrige certains bugs du clavier virtuel lors de la saisie de texte.\n- Corrige des bugs et améliore la compatibilité avec plusieurs jeux."
+  "versionCode": 19,
+  "versionName": "0.2.2",
+  "url": "https://github.com/ziksanchez/NaviaXP-Updates/releases/download/0.2.2/NaviaXP-0.2.2-release.apk",
+  "notas": "—Se han realizado correcciones para solucionar problemas relacionados con algunos juegos.\n—Se han iniciado labores de optimización para mejorar el rendimiento.\n—Se han implementado tres nuevos parches experimentales.\n—Se han corregido problemas relacionados con GPUs Adreno.",
+  "notes": "—Fixed issues affecting some games.\n—Started optimization work to improve performance.\n—Added three new experimental patches.\n—Fixed issues related to Adreno GPUs.",
+  "notes_fr": "—Correction de problèmes affectant certains jeux.\n—Début des travaux d'optimisation pour améliorer les performances.\n—Ajout de trois nouveaux patchs expérimentaux.\n—Correction de problèmes liés aux GPU Adreno."
 }
